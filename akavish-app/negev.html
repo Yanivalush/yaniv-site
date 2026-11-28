@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="img/icon-192.png">
+<title>צוות עכביש יישובי</title>
+<meta name="description" content="מיזם התנדבותי במועצה אזורית שדות נגב: צוות מתנדבים בכל יישוב שעוזר להקים ולקפל אירועי שמחה.">
+<meta property="og:title" content="צוות עכביש יישובי | שדות נגב">
+<meta property="og:description" content="שכנים שעוזרים לשכנים להקים את השמחות שלהם. רוצים צוות עכביש ביישוב שלכם?">
+<meta property="og:image" content="img/logo-negev-black.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;700&family=Secular+One&display=swap" rel="stylesheet">
+<style>
+/* Night-teal poster like "עכביש במספרים"; the new Sdot Negev spider hangs from the top, a 4-step thread tells how to start */
+:root{
+  --night:#0d2427; --night-2:#123236; --mint:#7fe3d8; --teal:#1aa598; --amber:#f0b04a; --paper:#f4f1ea; --ink:#0f2a2e;
+  --display:"Secular One","Rubik",Arial,sans-serif; --body:"Rubik",Arial,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{background:#081a1c;margin:0}
+body{font-family:var(--body);color:var(--paper);padding-block:24px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.sheet{position:relative;max-width:760px;margin:0 auto;background:radial-gradient(ellipse at 50% 0%,#1d4a4f 0%,var(--night) 55%);border-radius:28px;overflow:hidden;box-shadow:0 40px 90px -30px #000;isolation:isolate}
+.web{position:absolute;inset:0 0 auto;height:640px;width:100%;z-index:-1;opacity:.18}
+.web *{stroke:var(--mint);fill:none;stroke-width:1}
+.top{text-align:center;padding:0 24px 4px}
+.logo{display:block;width:min(230px,52vw);margin:0 auto;filter:drop-shadow(0 0 22px rgba(127,227,216,.28))}
+@media (prefers-reduced-motion:no-preference){.logo{animation:drop 1.4s cubic-bezier(.2,.9,.3,1.2) both;transform-origin:50% 0}}
+@keyframes drop{from{transform:translateY(-60px) rotate(-3deg);opacity:0}to{transform:none;opacity:1}}
+.kicker{display:inline-block;margin-top:18px;font-size:14px;letter-spacing:.04em;color:var(--mint);border:1px solid rgba(127,227,216,.4);border-radius:999px;padding:4px 14px}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,9vw,68px);line-height:1;margin:14px 0 10px;text-wrap:balance}
+h1 span{color:var(--mint)}
+.tag{font-size:clamp(17px,3.4vw,21px);line-height:1.45;opacity:.92;margin:0 auto;max-width:34ch;text-wrap:balance}
+
+h2{font-family:var(--display);font-weight:400;font-size:clamp(24px,5vw,32px);margin:0 0 18px;text-align:center}
+.block{padding:40px 28px 0}
+.does{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.do{background:var(--night-2);border:1px solid rgba(127,227,216,.18);border-radius:20px;padding:18px 14px;text-align:center;min-width:0}
+.do svg{width:44px;height:44px;stroke:var(--mint);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.do strong{display:block;font-family:var(--display);font-weight:400;font-size:20px;margin-top:8px}
+.do span{display:block;font-size:14.5px;opacity:.82;line-height:1.4;margin-top:4px}
+
+.proof{margin:40px 28px 0;padding:22px 24px;border-radius:24px;background:linear-gradient(135deg,var(--teal),#0e6f67);box-shadow:0 20px 40px -20px #000}
+.proof p{margin:0 0 14px;text-align:center;font-size:16px;opacity:.95}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.nums b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(34px,8vw,52px);line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.nums span{font-size:14px;opacity:.9;display:block;margin-top:4px;line-height:1.3}
+
+.steps{list-style:none;margin:0 auto;padding:0;max-width:560px;position:relative;display:grid;gap:14px}
+.steps::before{content:"";position:absolute;top:24px;bottom:24px;right:23px;width:2px;background:linear-gradient(var(--mint),rgba(127,227,216,.15))}
+.steps li{position:relative;display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:center}
+.steps .n{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--night);border:2px solid var(--mint);color:var(--mint);font-family:var(--display);font-size:24px;line-height:1}
+.steps .t{min-width:0}
+.steps strong{display:block;font-family:var(--display);font-weight:400;font-size:clamp(19px,3.8vw,23px);line-height:1.2}
+.steps small{display:block;font-size:15px;opacity:.82;line-height:1.4;margin-top:2px}
+
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:44px 44px 0}
+.photos figure{margin:0;background:#fff;padding:8px 8px 30px;border-radius:6px;box-shadow:0 14px 30px -12px #000;position:relative}
+.photos figure:nth-child(1){transform:rotate(-3deg)}
+.photos figure:nth-child(2){transform:rotate(2deg) translateY(-6px)}
+.photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px;display:block}
+.photos figcaption{position:absolute;bottom:6px;inset-inline:8px;text-align:center;color:var(--ink);font-size:13px;font-weight:600}
+
+.contact{margin:44px 28px 0;padding:24px;border-radius:24px;background:var(--paper);color:var(--ink);text-align:center}
+.contact h3{font-family:var(--display);font-weight:400;font-size:clamp(24px,5vw,30px);margin:0 0 6px}
+.contact p{margin:0 0 16px;font-size:16px;line-height:1.45}
+.who{font-family:var(--display);font-size:22px;margin-bottom:4px}
+.phone{direction:ltr;unicode-bidi:isolate;font-weight:700;font-size:20px;color:#0e6f67;font-variant-numeric:tabular-nums}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 20px;font-weight:700;font-size:16px;text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.wa{background:#1aa598;color:#fff}
+.call{background:var(--ink);color:var(--paper)}
+.site{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+
+.top{padding-top:34px}
+.hub{padding:6px 18px 0;text-align:center}
+#hubsvg{display:block;width:100%;max-width:640px;margin:0 auto;height:auto;overflow:visible}
+#rings *{fill:none;stroke:var(--mint);stroke-opacity:.12;stroke-width:1.2}
+.thr{fill:none;stroke:#7fa3a4;stroke-opacity:.6;stroke-width:2.2}
+.thr.on{stroke:var(--mint);stroke-opacity:1;stroke-width:3;filter:drop-shadow(0 0 6px var(--mint))}
+.node{cursor:pointer}
+.node circle{fill:#1b3a3e;stroke:#4b6668;stroke-width:2}
+.node text{font-family:var(--body);font-size:27px;font-weight:600;fill:#7f9799}
+.node:hover text,.node:focus text{fill:#c9dcdb}
+.node:focus{outline:none}.node:focus-visible circle{stroke:var(--amber);stroke-width:4}
+.node.on circle{fill:var(--mint);stroke:#fff;filter:drop-shadow(0 0 10px var(--mint))}
+.node.on text{fill:#fff;font-family:var(--display);font-size:34px;font-weight:400;filter:drop-shadow(0 0 8px rgba(127,227,216,.8))}
+@media (prefers-reduced-motion:no-preference){.node.on circle{animation:pulse 2.2s ease-in-out infinite}.thr.on{stroke-dasharray:6 10;animation:flow 1.4s linear infinite}}
+@keyframes pulse{0%,100%{r:12}50%{r:17}}
+@keyframes flow{to{stroke-dashoffset:-32}}
+.hint{margin:4px auto 0;font-size:16px;opacity:.9;min-height:1.5em}
+.hint b{color:var(--mint)}
+.resident{display:block;width:fit-content;max-width:100%;margin:14px auto 0;padding:10px 22px;border-radius:999px;background:var(--mint);color:var(--ink);text-decoration:none;box-shadow:0 0 0 4px rgba(127,227,216,.25),0 16px 30px -14px #000}
+.resident .r1{display:block;font-family:var(--display);font-size:20px;line-height:1.15}
+.resident .r2{display:block;font-size:15px;font-weight:600;margin-top:2px}
+.resident:hover{background:#a3efe7}
+.resident .r3{display:block;font-size:14px;margin-top:6px;opacity:.75}
+.resident.second{background:transparent;color:var(--paper);border:2px solid rgba(244,241,234,.5);box-shadow:none;margin-top:10px;padding:8px 22px}
+.resident.second .r1{font-size:18px}
+.resident.second:hover{background:rgba(244,241,234,.08)}
+.hubbtns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
+.btn.big{font-size:17px;padding:13px 22px}
+.ghost{background:transparent;color:var(--paper);border:2px solid rgba(244,241,234,.5)}
+.foot{text-align:center;padding:30px 24px 30px;font-size:14px;opacity:.85}
+@media (max-width:520px){
+  .block{padding-inline:16px}.proof,.contact{margin-inline:16px}.photos{padding-inline:24px}
+  .does{grid-template-columns:1fr}
+  .do{display:grid;grid-template-columns:44px 1fr;gap:4px 14px;text-align:right;align-items:center}
+  .do svg{grid-row:span 2}.do strong{margin-top:0}
+}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <svg class="web" id="web" viewBox="0 0 760 640" preserveAspectRatio="xMidYMin slice" aria-hidden="true"></svg>
+  <header class="top">
+    <div><span class="kicker">מיזם התנדבותי במועצה אזורית שדות נגב</span></div>
+    <h1>צוות <span>עכביש</span> יישובי</h1>
+    <p class="tag">קבוצת מתנדבים מתוך הקהילה, לסיוע הדדי סביב אירועי שמחה</p>
+  </header>
+
+  <section class="hub" aria-label="מפת צוותי עכביש ביישובי המועצה">
+    <svg id="hubsvg" viewBox="0 0 800 800" role="img" aria-labelledby="hubdesc">
+      <desc id="hubdesc">העכביש של שדות נגב במרכז, וחוטים ממנו לכל 16 יישובי המועצה. רק שוקדה דולק, כי שם כבר יש צוות עכביש.</desc>
+      <g id="rings"></g>
+      <g id="threads"></g>
+      <image href="img/logo-negev-white.png" x="285" y="212" width="230" height="376" class="hublogo"/>
+      <g id="nodes"></g>
+    </svg>
+    <p class="hint" id="hint" aria-live="polite">כבר דולק: <b>שוקדה</b>. איזה יישוב יידלק הבא?</p>
+    <a class="resident" href="./">
+      <span class="r1">היישוב שלך דולק?</span>
+      <span class="r2">היכנסו אליו כדי להשתבץ ←</span>
+    </a>
+    <a class="resident second" href="#h-do">
+      <span class="r1">מה זה צוות עכביש?</span>
+      <span class="r2">גללו למטה ↓</span>
+    </a>
+  </section>
+
+  <section class="block" aria-labelledby="h-do">
+    <h2 id="h-do">מה הצוות עושה</h2>
+    <div class="does">
+      <div class="do">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="20" rx="17" ry="6"/><path d="M24 26v14M16 42h16"/><path d="M8 26l-3 12M40 26l3 12"/></svg>
+        <strong>מקימים</strong><span>שולחנות, כסאות ותאורה לאירוע המשפחתי</span>
+      </div>
+      <div class="do">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 30h28l-4 10H14z"/><path d="M14 30V18h20v12"/><path d="M24 8v10M19 13l5-5 5 5"/></svg>
+        <strong>מקפלים</strong><span>בסוף הערב, כדי שהמשפחה תוכל לנוח</span>
+      </div>
+      <div class="do">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 40s-14-8.5-14-19a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 10.5-14 19-14 19z"/></svg>
+        <strong>בחינם</strong><span>לאירוע משפחתי: ברית, בר ובת מצווה, חתונה</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="proof" id="shokeda" aria-label="עכביש שוקדה במספרים">
+    <p>המודל כבר עובד במושב שוקדה</p>
+    <div class="nums">
+      <div><b>186</b><span>אירועים מאז 2021</span></div>
+      <div><b>81</b><span>משפחות</span></div>
+      <div><b>2018</b><span>שנת ההקמה</span></div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="h-how">
+    <h2 id="h-how">איך מקימים צוות ביישוב שלכם</h2>
+    <ol class="steps">
+      <li><span class="n">1</span><div class="t"><strong>מוצאים מובילים</strong><small>שניים או שלושה ״משוגעים לדבר״</small></div></li>
+      <li><span class="n">2</span><div class="t"><strong>סדנת הכשרה של יומיים</strong><small>לומדים את המודל ומתרגלים בשטח</small></div></li>
+      <li><span class="n">3</span><div class="t"><strong>מקימים צוות</strong><small>אפשר להתחיל גם בלי ציוד בכלל</small></div></li>
+      <li><span class="n">4</span><div class="t"><strong>מצטרפים לרשת</strong><small>צוותי עכביש בכל יישובי המועצה</small></div></li>
+    </ol>
+  </section>
+
+  <div class="photos">
+    <figure><img src="img/hero.jpg" alt="שולחנות עגולים וכיסאות עץ מוכנים לאירוע בשוקדה" loading="lazy"><figcaption>אירוע שהצוות הקים</figcaption></figure>
+    <figure><img src="img/trailer.jpg" alt="עגלת הציוד המצוירת של צוות עכביש" loading="lazy"><figcaption>עגלת הציוד</figcaption></figure>
+  </div>
+
+  <section class="contact" aria-labelledby="h-contact">
+    <h3 id="h-contact">רוצים צוות עכביש ביישוב שלכם?</h3>
+    <p>דברו איתי, ונבנה יחד את הצוות הראשון</p>
+    <div class="who">יניב אלוש</div>
+    <div class="phone">[PHONE]</div>
+    <div class="btns">
+      <a class="btn wa" href="https://wa.me/[WA]" target="_blank" rel="noopener">וואטסאפ</a>
+      <a class="btn call" href="tel:[TEL]">שיחה</a>
+      <a class="btn site" href="./">לאתר עכביש</a>
+    </div>
+  </section>
+
+  <footer class="foot">צוות עכביש · מועצה אזורית שדות נגב</footer>
+</div>
+<script>
+(function(){const s=document.getElementById('web');if(!s)return;let h='';const cx=380,cy=0,n=13,R=[90,180,280,390,510,640];
+for(let i=0;i<n;i++){const a=Math.PI*i/(n-1);h+=`<line x1="${cx}" y1="${cy}" x2="${cx+Math.cos(a)*900}" y2="${cy+Math.sin(a)*900}"/>`;}
+R.forEach(r=>{let d='';for(let i=0;i<n;i++){const a=Math.PI*i/(n-1);d+=(i?'L':'M')+(cx+Math.cos(a)*r).toFixed(1)+','+(cy+Math.sin(a)*r).toFixed(1);}h+=`<path d="${d}"/>`;});s.innerHTML=h;})();
+
+/* Hub: 16 villages of Sdot Negev around the spider; only Shokeda is lit */
+(function(){
+  const NS='http://www.w3.org/2000/svg';
+  const V=['שוקדה','בית הגדי','גבעולים','זמרת','זרועה','יושיביה','כפר מימון','מלילות','מעגלים','סעד','עלומים','שובה','שיבולים','שרשרת','תושיה','תקומה'];
+  const C={x:400,y:400},RN=345,RT=322,LIVE='שוקדה';
+  const rings=document.getElementById('rings'),thr=document.getElementById('threads'),nodes=document.getElementById('nodes'),hint=document.getElementById('hint');
+  const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+  const N=V.length,ang=i=>-Math.PI/2+ (i+0.5)*2*Math.PI/N; // start near top, Shokeda first
+  [120,190,260,322].forEach(r=>{let d='';for(let i=0;i<N;i++){const a=ang(i);d+=(i?'L':'M')+(C.x+Math.cos(a)*r).toFixed(1)+','+(C.y+Math.sin(a)*r).toFixed(1)}rings.appendChild(el('path',{d:d+'Z'}))});
+  V.forEach((name,i)=>{
+    const a=ang(i),on=name===LIVE;
+    const x=C.x+Math.cos(a)*RT,y=C.y+Math.sin(a)*RT;
+    const mx=C.x+Math.cos(a+0.12)*RT*0.55,my=C.y+Math.sin(a+0.12)*RT*0.55;
+    thr.appendChild(el('path',{d:`M${C.x},${C.y+20} Q${mx.toFixed(1)},${my.toFixed(1)} ${x.toFixed(1)},${y.toFixed(1)}`,class:'thr'+(on?' on':'')}));
+    const g=el('g',{class:'node'+(on?' on':''),tabindex:'0',role:'button','aria-label':on?`${name}: יש צוות עכביש. לאתר של שוקדה`:`${name}: עדיין אין צוות עכביש`});
+    g.appendChild(el('circle',{cx:x.toFixed(1),cy:y.toFixed(1),r:on?14:9}));
+    const tx=C.x+Math.cos(a)*(RN+ (Math.abs(Math.cos(a))>0.5?18:0)),ty=C.y+Math.sin(a)*RN+9;
+    const anchor=Math.cos(a)>0.25?'start':Math.cos(a)<-0.25?'end':'middle';
+    const t=el('text',{x:tx.toFixed(1),y:(ty+(Math.sin(a)>0.8?16:Math.sin(a)<-0.8?-8:0)).toFixed(1),'text-anchor':anchor,direction:'rtl'});t.textContent=name;g.appendChild(t);
+    const act=()=>{if(on){location.href='./';return}
+      hint.innerHTML=`<b>${name}</b> עדיין לא דולק. רוצים להדליק אותו? <a href="#h-contact" style="color:var(--amber)">דברו איתנו</a>`;};
+    g.addEventListener('click',act);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();act()}});
+    nodes.appendChild(g);
+  });
+})();
+</script>
+</body>
+</html>
