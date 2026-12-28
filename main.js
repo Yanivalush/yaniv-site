@@ -12,7 +12,7 @@
   var hdr = document.querySelector('.hdr');
   if(hdr) addEventListener('scroll', function(){ hdr.classList.toggle('small', scrollY > 300); }, { passive: true });
 
-  // the gold rings around the portrait turn a little with the scroll
+  // the wheel around the portrait turns a little with the scroll
   var sun = document.querySelector('.sun');
   if(sun) addEventListener('scroll', function(){ if(scrollY < 1200) sun.style.setProperty('--turn', (scrollY / 8).toFixed(1)); }, { passive: true });
 
