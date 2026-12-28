@@ -213,7 +213,7 @@ footer nav{ display:flex; gap:16px; flex-wrap:wrap; } footer a{ text-decoration:
   .story .inner{ display:grid; grid-template-columns:.9fr 1.1fr; gap:70px; align-items:start; } .portrait{ height:560px; margin:0; }
   .quote blockquote{ font-size:76px; }
   .tile{ height:560px; } .tile .cap{ right:44px; bottom:44px; } .tile h3{ font-size:56px; }
-  .path{ margin-top:80px; } .path h3{ font-size:40px; } .path ol{ display:grid; grid-template-columns:repeat(4,1fr); }
+  .path{ margin-top:80px; } .path h3{ font-size:40px; } .path ol{ display:grid; grid-template-columns:repeat(5,1fr); }
   .path li{ padding:36px 0 0 28px; } .path li::before{ top:0; } .path li::after{ right:0; left:0; top:10px; bottom:auto; width:auto; height:1px; }
   .card{ grid-template-columns:.8fr 1.2fr; } .side{ padding:60px 48px; } .side h2{ font-size:62px; } .pick{ padding:54px 48px 44px; } .pick h3{ font-size:34px; }
   .pick ul{ grid-template-columns:1fr 1fr; } .pick li:last-child{ grid-column:1/-1; }
