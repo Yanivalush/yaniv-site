@@ -12,6 +12,10 @@
   var hdr = document.querySelector('.hdr');
   if(hdr) addEventListener('scroll', function(){ hdr.classList.toggle('small', scrollY > 300); }, { passive: true });
 
+  // the gold rings around the portrait turn a little with the scroll
+  var sun = document.querySelector('.sun');
+  if(sun) addEventListener('scroll', function(){ if(scrollY < 1200) sun.style.setProperty('--turn', (scrollY / 8).toFixed(1)); }, { passive: true });
+
   var btn = document.querySelector('.menu-btn'), drawer = document.getElementById('drawer');
   if(btn && drawer){
     var setOpen = function(open){
